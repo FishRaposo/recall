@@ -1,5 +1,18 @@
 # Recall
 
+**A small arcade game about one blade that always comes back.**
+
+One mechanic, taken seriously: the blade returns to where you threw it from, so every shot is also a retreat.
+
+[**Live demo**](https://fishraposo.github.io/recall/)
+
+## What you get
+
+- Single-mechanic arcade loop
+- Canvas rendering with a fixed timestep
+- Score and run structure
+
+---
 A small arcade game about one blade that always comes back.
 
 ![Recall gameplay: the blade flies out, cuts through a pack of enemies and curves back to the player](media/demo.gif)
